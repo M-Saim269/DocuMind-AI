@@ -6,3 +6,4 @@ __pycache__/
 .DS_Store
 .vscode/
 app_bckup.py
+app_backup.py
