@@ -10,6 +10,17 @@ DocuMind AI allows users to upload PDF documents, generate AI-powered summaries,
 
 > **Note:** The live demo uses HTTP. Avoid uploading sensitive or confidential documents.
 
+## 📸 Project Screenshots
+
+### Home Interface
+![DocuMind AI Home](assets/home.png)
+
+### PDF Upload & Document Processing
+![Document Processing](assets/document-processing.png)
+
+### AI-Generated Document Summary
+![AI Summary](assets/ai-summary.png)
+
 ## ✨ Features
 
 - Upload and process PDF documents.
